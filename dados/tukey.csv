@@ -1,0 +1,4 @@
+comparacao,diferenca_ms,erro_padrao_ms,q,q_critico_95,ic95_inf_ms,ic95_sup_ms,p_ajustado,significativo
+QuickSortIterativo - QuickSortRecursivo,-11.8200,0.59671,19.8087,3.3722,-13.8322,-9.8078,3.090042e-10,sim
+MergeSort - QuickSortRecursivo,27.5775,0.59671,46.2161,3.3722,25.5653,29.5897,3.090042e-10,sim
+MergeSort - QuickSortIterativo,39.3974,0.59671,66.0248,3.3722,37.3853,41.4096,3.090042e-10,sim

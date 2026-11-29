@@ -1,0 +1,4 @@
+algoritmo,execucoes,media_ms,desvio_padrao_ms,coef_variacao_pct,mediana_ms,minimo_ms,maximo_ms,erro_padrao_ms,t_critico,ic95_inf_ms,ic95_sup_ms,semiamplitude_ms,erro_relativo_pct
+QuickSortRecursivo,30,91.1163,2.5304,2.7771,90.1896,86.5422,96.0367,0.46198,2.045230,90.1714,92.0611,0.9449,1.0370
+QuickSortIterativo,30,79.2963,3.1279,3.9446,78.6671,75.1084,86.4921,0.57107,2.045230,78.1283,80.4643,1.1680,1.4729
+MergeSort,30,118.6937,3.9823,3.3551,118.3168,112.2055,129.6055,0.72707,2.045230,117.2067,120.1808,1.4870,1.2528

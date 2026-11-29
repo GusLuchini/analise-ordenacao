@@ -1,0 +1,4 @@
+algoritmo_a,algoritmo_b,ic_a_inf,ic_a_sup,ic_b_inf,ic_b_sup,sobrepoem,media_dentro_do_outro_ic,conclusao
+QuickSortRecursivo,QuickSortIterativo,90.1714,92.0611,78.1283,80.4643,nao,nao,diferenca significativa
+QuickSortRecursivo,MergeSort,90.1714,92.0611,117.2067,120.1808,nao,nao,diferenca significativa
+QuickSortIterativo,MergeSort,78.1283,80.4643,117.2067,120.1808,nao,nao,diferenca significativa

@@ -1,0 +1,4 @@
+algoritmo,n_piloto,media_ms,desvio_padrao_ms,coef_variacao_pct,z,erro_relativo_pct,n_necessario_z,n_necessario_t
+QuickSortRecursivo,10,93.4447,8.3240,8.9079,1.959964,5.0,13,15
+QuickSortIterativo,10,77.6436,1.4979,1.9291,1.959964,5.0,1,3
+MergeSort,10,117.6546,2.7915,2.3726,1.959964,5.0,1,4

@@ -1,0 +1,13 @@
+distribuicao,algoritmo,execucoes,media_ms,desvio_padrao_ms,ic95_inf_ms,ic95_sup_ms
+aleatoria,QuickSortRecursivo,30,91.1163,2.5304,90.1714,92.0611
+aleatoria,QuickSortIterativo,30,79.2963,3.1279,78.1283,80.4643
+aleatoria,MergeSort,30,118.6937,3.9823,117.2067,120.1808
+ordenada,QuickSortRecursivo,30,14.2019,0.3720,14.0630,14.3408
+ordenada,QuickSortIterativo,30,21.3401,0.4872,21.1582,21.5221
+ordenada,MergeSort,30,45.6768,1.0012,45.3030,46.0507
+inversa,QuickSortRecursivo,30,15.1756,0.5489,14.9707,15.3806
+inversa,QuickSortIterativo,30,21.9401,0.5048,21.7516,22.1286
+inversa,MergeSort,30,47.7961,2.7657,46.7633,48.8288
+repetidos,QuickSortRecursivo,30,59.1327,1.1536,58.7019,59.5634
+repetidos,QuickSortIterativo,30,46.0177,0.8249,45.7097,46.3257
+repetidos,MergeSort,30,82.3118,1.6203,81.7067,82.9168

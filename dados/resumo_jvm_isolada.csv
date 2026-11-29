@@ -1,0 +1,13 @@
+distribuicao,algoritmo,execucoes,media_ms,desvio_padrao_ms,ic95_inf_ms,ic95_sup_ms,razao_vs_qs_recursivo,razao_vs_qs_recursivo_mesma_jvm
+aleatoria,QuickSortRecursivo,30,89.2626,1.6317,88.6533,89.8719,1.0000,1.0000
+aleatoria,QuickSortIterativo,30,76.2304,1.7111,75.5914,76.8693,0.8540,0.8703
+aleatoria,MergeSort,30,114.2782,2.1718,113.4673,115.0892,1.2802,1.3027
+ordenada,QuickSortRecursivo,30,13.4129,0.5981,13.1896,13.6362,1.0000,1.0000
+ordenada,QuickSortIterativo,30,14.3944,0.7075,14.1303,14.6586,1.0732,1.5026
+ordenada,MergeSort,30,40.2197,2.0371,39.4591,40.9804,2.9986,3.2163
+inversa,QuickSortRecursivo,30,17.5928,0.8098,17.2905,17.8952,1.0000,1.0000
+inversa,QuickSortIterativo,30,20.9434,0.9138,20.6022,21.2846,1.1905,1.4457
+inversa,MergeSort,30,63.9283,1.7501,63.2748,64.5818,3.6338,3.1495
+repetidos,QuickSortRecursivo,30,63.2803,1.1762,62.8411,63.7195,1.0000,1.0000
+repetidos,QuickSortIterativo,30,50.7980,1.4053,50.2733,51.3228,0.8027,0.7782
+repetidos,MergeSort,30,84.4356,2.2693,83.5882,85.2830,1.3343,1.3920

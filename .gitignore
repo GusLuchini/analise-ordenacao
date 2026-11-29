@@ -1,0 +1,11 @@
+# Saída da compilação
+out/
+*.class
+*.tmp
+
+# Gerados localmente, fora do escopo pedido no enunciado (apenas implementação + CSV)
+dados_rapido/
+dados/*.txt
+relatorio/
+executar.ps1
+executar.sh
